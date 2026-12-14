@@ -29,7 +29,7 @@ except ImportError:
 # ==================== الإعدادات الأساسية ====================
 API_ID = 31896121                                                 # App api_id
 API_HASH = "4b96c8f53d94f9e1c1a0dba376e22d9c"                    # App api_hash
-BOT_TOKEN = "8890473484:AAHzUcZEWAG74LIuqlz-kp0TsUeHbgcDXz0"    # Bot Token
+BOT_TOKEN = "8890473484:AAFiClTKSY9rJbsq1l_jMJSI0vqs7OMmXcE"    # Bot Token
 # =============================================================
 
 # تهيئة مسار FFmpeg المدمج
